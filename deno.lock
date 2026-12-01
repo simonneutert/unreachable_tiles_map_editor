@@ -2,8 +2,8 @@
   "version": "5",
   "specifiers": {
     "jsr:@danet/handlebars@^0.0.3": "0.0.3",
-    "jsr:@oak/commons@1": "1.0.1",
-    "jsr:@oak/oak@^17.2.0": "17.2.0",
+    "jsr:@oak/commons@1": "1.0.2",
+    "jsr:@oak/oak@^17.2.2": "17.2.2",
     "jsr:@std/assert@1": "1.0.19",
     "jsr:@std/bytes@1": "1.0.6",
     "jsr:@std/crypto@1": "1.1.0",
@@ -27,8 +27,8 @@
         "npm:handlebars"
       ]
     },
-    "@oak/commons@1.0.1": {
-      "integrity": "889ff210f0b4292591721be07244ecb1b5c118742f5273c70cf30d7cd4184d0c",
+    "@oak/commons@1.0.2": {
+      "integrity": "8f7d8581b8c769acebbd196b1729991563ec184c8ed70a0710aba8b471a53a52",
       "dependencies": [
         "jsr:@std/assert",
         "jsr:@std/bytes",
@@ -38,8 +38,8 @@
         "jsr:@std/media-types"
       ]
     },
-    "@oak/oak@17.2.0": {
-      "integrity": "938537a92fc7922a46a9984696c65fb189c9baad164416ac3e336768a9ff0cd1",
+    "@oak/oak@17.2.2": {
+      "integrity": "e302b67753b8dca51da9d9c9244036cd95a1852ffa1c3dda857818b6e3066553",
       "dependencies": [
         "jsr:@oak/commons",
         "jsr:@std/assert",
@@ -118,7 +118,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@danet/handlebars@^0.0.3",
-      "jsr:@oak/oak@^17.2.0"
+      "jsr:@oak/oak@^17.2.2"
     ]
   }
 }
